@@ -1,0 +1,8 @@
+build/
+*.o
+*.exe
+*.log
+*.out
+*.err
+__pycache__/
+.DS_Store
